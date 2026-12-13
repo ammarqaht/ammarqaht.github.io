@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ammar Alqahtani — Software Engineer · AI</title>
+<meta name="description" content="Ammar Alqahtani — Software Engineering student at KFUPM, AI engineer and founder of Medad. KAUST Academy AI top 100, research at the University of Toronto.">
+<meta property="og:title" content="Ammar Alqahtani — Software Engineer · AI">
+<meta property="og:description" content="Software Engineering at KFUPM. AI research. Founder of Medad.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e0d0b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230e0d0b'/><text x='32' y='45' font-size='38' text-anchor='middle' fill='%23c9a45c' font-family='Georgia,serif'>A</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e0d0b; --bg2:#14120f; --ink:#ece6d8; --mute:#9a9283; --line:#2a2620;
+  --gold:#c9a45c; --gold2:#e3c98a;
+  --serif:'Fraunces','IBM Plex Sans Arabic',Georgia,serif;
+  --sans:'Inter','IBM Plex Sans Arabic',system-ui,sans-serif;
+  --max:1080px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+[dir=rtl] body, body[dir=rtl]{font-family:'IBM Plex Sans Arabic',var(--sans)}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--gold);color:var(--bg)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+/* ambient glow */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(900px 500px at 78% -5%,rgba(201,164,92,.13),transparent 60%),
+             radial-gradient(700px 500px at 5% 40%,rgba(201,164,92,.05),transparent 60%)}
+main,header,footer{position:relative;z-index:1}
+/* nav */
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(14,13,11,.72);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.mark{font-family:var(--serif);font-size:22px;color:var(--gold);letter-spacing:.02em}
+nav ul{display:flex;gap:28px;list-style:none;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+[dir=rtl] nav ul{letter-spacing:0;text-transform:none;font-size:14px}
+nav ul a:hover{color:var(--gold2)}
+.lang{border:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:12px;padding:6px 14px;border-radius:99px;cursor:pointer;transition:.2s}
+.lang:hover{border-color:var(--gold);color:var(--gold2)}
+@media(max-width:720px){nav ul{display:none}}
+/* hero */
+.hero{min-height:calc(100vh - 64px);display:flex;align-items:center;padding:80px 0}
+.hero .wrap{width:100%}
+.eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:28px;display:flex;align-items:center;gap:14px}
+[dir=rtl] .eyebrow{letter-spacing:0;font-size:14px}
+.eyebrow::before{content:"";width:42px;height:1px;background:var(--gold)}
+h1{font-family:var(--serif);font-weight:300;font-size:clamp(46px,9vw,112px);line-height:1.02;letter-spacing:-.025em}
+[dir=rtl] h1{letter-spacing:0;line-height:1.25;font-weight:500}
+h1 em{font-style:italic;color:var(--gold2);font-weight:300}
+.lead{max-width:600px;margin-top:34px;font-size:clamp(17px,2vw,20px);color:var(--mute)}
+.lead b{color:var(--ink);font-weight:400}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:44px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 26px;border-radius:99px;font-size:14px;border:1px solid var(--line);transition:.25s;font-weight:400}
+.btn.primary{background:var(--gold);color:#17130a;border-color:var(--gold)}
+.btn.primary:hover{background:var(--gold2)}
+.btn:not(.primary):hover{border-color:var(--gold);color:var(--gold2)}
+/* sections */
+section{padding:110px 0;border-top:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:200px 1fr;gap:40px;margin-bottom:56px}
+.sec-no{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:15px;padding-top:12px}
+h2{font-family:var(--serif);font-weight:300;font-size:clamp(32px,5vw,56px);line-height:1.1;letter-spacing:-.015em}
+[dir=rtl] h2{letter-spacing:0;font-weight:500;line-height:1.35}
+@media(max-width:720px){.sec-head{grid-template-columns:1fr;gap:6px}}
+.about p{font-size:clamp(19px,2.4vw,26px);font-family:var(--serif);font-weight:300;line-height:1.55;max-width:820px;color:var(--ink)}
+[dir=rtl] .about p{font-family:'IBM Plex Sans Arabic';font-weight:300;line-height:1.9}
+.about p span{color:var(--gold2);font-style:italic}
+/* focus */
+.focus{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.focus>div{background:var(--bg);padding:40px 36px}
+.focus h3{font-family:var(--serif);font-weight:400;font-size:28px;margin-bottom:12px}
+[dir=rtl] .focus h3{font-weight:500}
+.focus p{color:var(--mute);font-size:15px}
+.focus .tags{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:12px;padding:4px 12px;border:1px solid var(--line);border-radius:99px;color:var(--mute);direction:ltr}
+@media(max-width:720px){.focus{grid-template-columns:1fr}}
+/* work */
+.work{display:flex;flex-direction:column}
+.item{display:grid;grid-template-columns:200px 1fr auto;gap:40px;padding:34px 0;border-top:1px solid var(--line);align-items:start;transition:.3s}
+.item:last-child{border-bottom:1px solid var(--line)}
+.item:hover{padding-inline:14px;background:linear-gradient(90deg,rgba(201,164,92,.06),transparent)}
+.item .yr{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:15px;padding-top:6px}
+.item h3{font-family:var(--serif);font-weight:400;font-size:clamp(24px,3vw,34px);line-height:1.2}
+[dir=rtl] .item h3{font-weight:500}
+.item p{color:var(--mute);margin-top:8px;max-width:560px;font-size:15px}
+.item .stack{margin-top:14px;font-size:12px;color:var(--gold2);opacity:.85;letter-spacing:.04em;direction:ltr;text-align:start}
+.item .go{font-size:13px;color:var(--mute);padding-top:10px;white-space:nowrap}
+a.item:hover .go{color:var(--gold2)}
+@media(max-width:720px){.item{grid-template-columns:1fr;gap:6px}.item .go{padding:0}}
+/* recognition */
+.rec{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.rec>div{border-top:1px solid var(--gold);padding-top:22px}
+.rec .big{font-family:var(--serif);font-size:clamp(34px,4.4vw,54px);font-weight:300;line-height:1.05;color:var(--gold2);direction:ltr;text-align:start}
+.rec p{margin-top:12px;color:var(--mute);font-size:15px}
+@media(max-width:720px){.rec{grid-template-columns:1fr}}
+/* skills */
+.skills{display:grid;grid-template-columns:200px 1fr;gap:40px;row-gap:0}
+.skills dt{font-family:var(--serif);font-style:italic;color:var(--gold);padding:20px 0;border-top:1px solid var(--line)}
+.skills dd{padding:20px 0;border-top:1px solid var(--line);color:var(--ink);direction:ltr;text-align:start}
+[dir=rtl] .skills dd{text-align:right}
+@media(max-width:720px){.skills{grid-template-columns:1fr;gap:0}.skills dt{border:0;padding-bottom:0}}
+/* contact */
+.contact{text-align:center;padding:140px 0}
+.contact h2{font-size:clamp(40px,7vw,88px)}
+.contact h2 em{color:var(--gold2)}
+.contact .cta{justify-content:center}
+.mail{display:inline-block;margin-top:34px;font-family:var(--serif);font-size:clamp(20px,3vw,30px);border-bottom:1px solid var(--gold);padding-bottom:4px;direction:ltr}
+.mail:hover{color:var(--gold2)}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a href="#top" class="mark">A.Q</a>
+    <ul>
+      <li><a href="#about" data-i18n="n_about">About</a></li>
+      <li><a href="#focus" data-i18n="n_focus">Focus</a></li>
+      <li><a href="#work" data-i18n="n_work">Work</a></li>
+      <li><a href="#contact" data-i18n="n_contact">Contact</a></li>
+    </ul>
+    <button class="lang" id="lang" aria-label="Switch language">العربية</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow rv" data-i18n="eyebrow">Software Engineer · Artificial Intelligence</div>
+    <h1 class="rv"><span data-i18n="h1a">Ammar</span><br><em data-i18n="h1b">Alqahtani</em></h1>
+    <p class="lead rv" data-i18n-html="lead">Software Engineering student at <b>KFUPM</b>, building intelligent systems and the products around them. Founder of <b>Medad</b>.</p>
+    <div class="cta rv">
+      <a class="btn primary" href="#work" data-i18n="cta1">Selected work</a>
+      <a class="btn" href="https://github.com/ammarqaht" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn" href="https://linkedin.com/in/ammarqaht" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">I</div><h2 data-i18n="about_h">About</h2></div>
+    <div class="about rv"><p data-i18n-html="about_p">I'm a software engineer drawn to <span>artificial intelligence</span> and to the craft of shipping real products. I study at KFUPM, research computer vision, and run a small studio that builds Arabic-first platforms for communities and schools.</p></div>
+  </div>
+</section>
+
+<section id="recognition">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">II</div><h2 data-i18n="rec_h">Milestones</h2></div>
+    <div class="rec rv">
+      <div><div class="big">Top 100</div><p data-i18n="rec1">of ~20,000 in KAUST Academy's national AI program.</p></div>
+      <div><div class="big">U of T</div><p data-i18n="rec2">Research placement at the University of Toronto.</p></div>
+      <div><div class="big">1,000+</div><p data-i18n="rec3">Users across the platforms I've built.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="focus">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">III</div><h2 data-i18n="focus_h">Interests</h2></div>
+    <div class="focus rv">
+      <div>
+        <h3 data-i18n="f1h">Artificial Intelligence</h3>
+        <p data-i18n="f1p">Computer vision, deep learning and generative AI, with a focus on applying them where precision matters.</p>
+        <div class="tags"><span class="tag">Computer Vision</span><span class="tag">NLP</span><span class="tag">Reinforcement Learning</span><span class="tag">Generative AI</span></div>
+      </div>
+      <div>
+        <h3 data-i18n="f2h">Software Development</h3>
+        <p data-i18n="f2p">Full-stack products, designed carefully and delivered end to end, in Arabic and English.</p>
+        <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">IV</div><h2 data-i18n="work_h">Selected work</h2></div>
+    <div class="work rv">
+      <div class="item">
+        <div class="yr">2026</div>
+        <div><h3 data-i18n="w1h">Surgical Tool Pose Estimation</h3><p data-i18n="w1p">3D pose estimation of surgical tools inside medical scans, built at the University of Toronto for robot-assisted microsurgery.</p><div class="stack">Python · PyTorch · CUDA</div></div>
+        <div class="go" data-i18n="w1g">Research</div>
+      </div>
+      <a class="item" href="https://github.com/ammarqaht/halqah" target="_blank" rel="noopener">
+        <div class="yr">2026</div>
+        <div><h3 data-i18n="w2h">Halqah</h3><p data-i18n="w2p">A management system for Quran circles that replaces a manual spreadsheet workflow with automatic dashboards.</p><div class="stack">Next.js · TypeScript · Docker</div></div>
+        <div class="go">GitHub ↗</div>
+      </a>
+      <a class="item" href="https://github.com/ammarqaht/binaa-ataa-public" target="_blank" rel="noopener">
+        <div class="yr">2026</div>
+        <div><h3 data-i18n="w3h">Binaa &amp; Ataa</h3><p data-i18n="w3p">A student points system with role-based interfaces for students and supervisors.</p><div class="stack">Next.js · TypeScript · Supabase</div></div>
+        <div class="go">GitHub ↗</div>
+      </a>
+      <a class="item" href="https://github.com/ammarqaht/Nibras" target="_blank" rel="noopener">
+        <div class="yr">2026</div>
+        <div><h3 data-i18n="w4h">Nibras</h3><p data-i18n="w4p">An Arabic registration platform for a summer club, built for hundreds of members.</p><div class="stack">Next.js · TypeScript · PostgreSQL</div></div>
+        <div class="go">GitHub ↗</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">V</div><h2 data-i18n="edu_h">Education &amp; skills</h2></div>
+    <dl class="skills rv">
+      <dt data-i18n="s0">Education</dt><dd>B.Sc. Software Engineering, KFUPM — 2023 to 2027</dd>
+      <dt data-i18n="s1">Programs</dt><dd>KAUST Academy AI Specialization · Python for Everybody (University of Michigan)</dd>
+      <dt data-i18n="s2">Languages</dt><dd>Python · Java · TypeScript · JavaScript · SQL</dd>
+      <dt data-i18n="s3">AI &amp; Data</dt><dd>PyTorch · scikit-learn · NumPy · CUDA</dd>
+      <dt data-i18n="s4">Web</dt><dd>Next.js · React · Tailwind CSS · Supabase · Prisma · Vercel</dd>
+      <dt data-i18n="s5">Spoken</dt><dd>Arabic (Native) · English (Fluent)</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2 class="rv"><span data-i18n="c_h1">Let's build</span> <em data-i18n="c_h2">something.</em></h2>
+    <a class="mail rv" href="mailto:ammarqaht@gmail.com">ammarqaht@gmail.com</a>
+    <div class="cta rv">
+      <a class="btn" href="https://github.com/ammarqaht" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn" href="https://linkedin.com/in/ammarqaht" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Ammar Alqahtani</span><span data-i18n="foot">Dammam, Saudi Arabia</span></div></footer>
+
+<script>
+const T={
+ ar:{n_about:"نبذة",n_focus:"الاهتمامات",n_work:"الأعمال",n_contact:"تواصل",
+  eyebrow:"مهندس برمجيات · ذكاء اصطناعي",h1a:"عمّار",h1b:"القحطاني",
+  lead:"طالب هندسة برمجيات في <b>جامعة الملك فهد للبترول والمعادن</b>، أبني أنظمة ذكية والمنتجات المحيطة بها. مؤسس <b>مداد</b>.",
+  cta1:"أبرز الأعمال",about_h:"نبذة",
+  about_p:"مهندس برمجيات يجذبني <span>الذكاء الاصطناعي</span> وحرفة بناء منتجات حقيقية. أدرس في جامعة الملك فهد، وأبحث في الرؤية الحاسوبية، وأدير استوديو صغيراً يبني منصات عربية للمجتمعات والمدارس.",
+  rec_h:"محطات",rec1:"من أصل نحو 20,000 في برنامج كاوست أكاديمي الوطني للذكاء الاصطناعي.",rec2:"تدريب بحثي في جامعة تورنتو.",rec3:"مستخدم عبر المنصات التي بنيتها.",
+  focus_h:"الاهتمامات",f1h:"الذكاء الاصطناعي",f1p:"الرؤية الحاسوبية والتعلّم العميق والذكاء الاصطناعي التوليدي، مع التركيز على تطبيقها حيث تهمّ الدقة.",
+  f2h:"تطوير البرمجيات",f2p:"منتجات متكاملة، مصممة بعناية ومسلَّمة من الفكرة إلى التسليم، بالعربية والإنجليزية.",
+  work_h:"أبرز الأعمال",w1h:"تقدير وضعية الأدوات الجراحية",w1p:"تقدير ثلاثي الأبعاد لوضعية الأدوات الجراحية داخل الصور الطبية، ضمن بحث في جامعة تورنتو للجراحة الدقيقة بمساعدة الروبوت.",w1g:"بحث",
+  w2h:"حلقة",w2p:"نظام لإدارة حلقات تحفيظ القرآن يستبدل العمل اليدوي على الجداول بلوحات تُولَّد تلقائياً.",
+  w3h:"بناء وعطاء",w3p:"نظام نقاط للطلاب بواجهات حسب الدور للطلاب والمشرفين.",
+  w4h:"نبراس",w4p:"منصة تسجيل عربية لنادٍ صيفي، لمئات الأعضاء.",
+  edu_h:"التعليم والمهارات",s0:"التعليم",s1:"البرامج",s2:"اللغات البرمجية",s3:"الذكاء والبيانات",s4:"الويب",s5:"اللغات",
+  c_h1:"لنبنِ",c_h2:"شيئاً.",foot:"الدمام، المملكة العربية السعودية"}
+};
+const en={};
+document.querySelectorAll('[data-i18n],[data-i18n-html]').forEach(el=>{
+  const k=el.dataset.i18n||el.dataset.i18nHtml;en[k]=el.innerHTML;
+});
+const btn=document.getElementById('lang');
+function setLang(l){
+  const dict=l==='ar'?T.ar:en;
+  document.querySelectorAll('[data-i18n],[data-i18n-html]').forEach(el=>{
+    const k=el.dataset.i18n||el.dataset.i18nHtml;
+    if(dict[k]!==undefined)el.innerHTML=dict[k];
+  });
+  document.documentElement.lang=l;
+  document.documentElement.dir=l==='ar'?'rtl':'ltr';
+  document.body.setAttribute('dir',l==='ar'?'rtl':'ltr');
+  btn.textContent=l==='ar'?'English':'العربية';
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+btn.addEventListener('click',()=>setLang(document.documentElement.lang==='ar'?'en':'ar'));
+try{if(localStorage.getItem('lang')==='ar')setLang('ar')}catch(e){}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
